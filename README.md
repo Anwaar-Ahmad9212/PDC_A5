@@ -1,4 +1,4 @@
-# Parallel & Distributed Computing (PDC) — Assignment 4 / 5
+# Parallel & Distributed Computing (PDC) — Assignment 5
 **Course:** CS / SE — Parallel & Distributed Computing  
 **Topic:** Message-Passing Paradigm (MPI), Collective Operations & Parallel Performance Analyzer  
 
